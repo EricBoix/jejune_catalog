@@ -14,3 +14,6 @@ documents:
   - name: jejune_doc_Zen_Flesh_Zen_Bones
     url: https://github.com/EricBoix/jejune_doc_Zen_Flesh_Zen_Bones
     public: true
+  - name: jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2
+    url: https://github.com/EricBoix/jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2
+    public: true
