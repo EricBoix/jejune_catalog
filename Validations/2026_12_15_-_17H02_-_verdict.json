@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "result": "validated",
+  "options": {
+    "no_cache": true,
+    "local_document": true,
+    "local_pdf_to_markdown": true,
+    "with_debug_comments": true
+  },
+  "ecosystem": {
+    "root_dir": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos",
+    "repositories": [
+      {
+        "name": "pdf-to-markdown",
+        "kind": "component",
+        "location": "root",
+        "path": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos/pdf-to-markdown",
+        "commit": "2a99b90",
+        "dirty": false,
+        "up_to_date": true,
+        "remote_relation": "in-sync"
+      },
+      {
+        "name": "jejune_doc_Collecting_Gold_Dust",
+        "kind": "book",
+        "location": "root",
+        "path": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos/jejune_doc_Collecting_Gold_Dust",
+        "commit": "76efe5e",
+        "dirty": false,
+        "up_to_date": true,
+        "remote_relation": "in-sync"
+      },
+      {
+        "name": "jejune_doc_Four_Noble_Truths",
+        "kind": "book",
+        "location": "root",
+        "path": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos/jejune_doc_Four_Noble_Truths",
+        "commit": "2b4440b",
+        "dirty": false,
+        "up_to_date": true,
+        "remote_relation": "in-sync"
+      },
+      {
+        "name": "jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2",
+        "kind": "book",
+        "location": "root",
+        "path": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos/jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2",
+        "commit": "c367d27",
+        "dirty": false,
+        "up_to_date": true,
+        "remote_relation": "in-sync"
+      },
+      {
+        "name": "jejune_doc_Rob_Burbea",
+        "kind": "book",
+        "location": "root",
+        "path": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos/jejune_doc_Rob_Burbea",
+        "commit": "ede5ae8",
+        "dirty": false,
+        "up_to_date": true,
+        "remote_relation": "in-sync"
+      },
+      {
+        "name": "jejune_doc_The_Mind_Illuminated",
+        "kind": "book",
+        "location": "root",
+        "path": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos/jejune_doc_The_Mind_Illuminated",
+        "commit": "79ed614",
+        "dirty": false,
+        "up_to_date": true,
+        "remote_relation": "in-sync"
+      },
+      {
+        "name": "jejune_doc_Zen_Flesh_Zen_Bones",
+        "kind": "book",
+        "location": "root",
+        "path": "/Users/ericboix/UNSAVED/tmp/EricBoixRepos/jejune_doc_Zen_Flesh_Zen_Bones",
+        "commit": "199e869",
+        "dirty": false,
+        "up_to_date": true,
+        "remote_relation": "in-sync"
+      }
+    ]
+  },
+  "catalog_entries": 6,
+  "documents": [
+    {
+      "name": "jejune_doc_Four_Noble_Truths",
+      "outcome": "skipped",
+      "detail": "no DockerContext",
+      "skipped_reason": "no DockerContext",
+      "repository": "jejune_doc_Four_Noble_Truths",
+      "location": "local",
+      "sources": null,
+      "output_file": null,
+      "output_tail": [],
+      "failed_tests": []
+    },
+    {
+      "name": "jejune_doc_Collecting_Gold_Dust",
+      "outcome": "unchanged",
+      "detail": "tests passed (document: root:../jejune_doc_Collecting_Gold_Dust, pdf-to-markdown: root:../pdf-to-markdown)",
+      "skipped_reason": null,
+      "repository": "jejune_doc_Collecting_Gold_Dust",
+      "location": "local",
+      "sources": {
+        "document": "root:../jejune_doc_Collecting_Gold_Dust",
+        "pdf_to_markdown": "root:../pdf-to-markdown"
+      },
+      "output_file": null,
+      "output_tail": [],
+      "failed_tests": []
+    },
+    {
+      "name": "jejune_doc_Rob_Burbea",
+      "outcome": "unchanged",
+      "detail": "tests passed (document: root:../jejune_doc_Rob_Burbea, pdf-to-markdown: root:../pdf-to-markdown)",
+      "skipped_reason": null,
+      "repository": "jejune_doc_Rob_Burbea",
+      "location": "local",
+      "sources": {
+        "document": "root:../jejune_doc_Rob_Burbea",
+        "pdf_to_markdown": "root:../pdf-to-markdown"
+      },
+      "output_file": null,
+      "output_tail": [],
+      "failed_tests": []
+    },
+    {
+      "name": "jejune_doc_Zen_Flesh_Zen_Bones",
+      "outcome": "unchanged",
+      "detail": "tests passed (document: root:../jejune_doc_Zen_Flesh_Zen_Bones, pdf-to-markdown: root:../pdf-to-markdown)",
+      "skipped_reason": null,
+      "repository": "jejune_doc_Zen_Flesh_Zen_Bones",
+      "location": "local",
+      "sources": {
+        "document": "root:../jejune_doc_Zen_Flesh_Zen_Bones",
+        "pdf_to_markdown": "root:../pdf-to-markdown"
+      },
+      "output_file": null,
+      "output_tail": [],
+      "failed_tests": []
+    },
+    {
+      "name": "jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2",
+      "outcome": "unchanged",
+      "detail": "tests passed (document: root:../jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2, pdf-to-markdown: root:../pdf-to-markdown)",
+      "skipped_reason": null,
+      "repository": "jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2",
+      "location": "local",
+      "sources": {
+        "document": "root:../jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2",
+        "pdf_to_markdown": "root:../pdf-to-markdown"
+      },
+      "output_file": null,
+      "output_tail": [],
+      "failed_tests": []
+    },
+    {
+      "name": "jejune_doc_The_Mind_Illuminated",
+      "outcome": "unchanged",
+      "detail": "tests passed (document: root:../jejune_doc_The_Mind_Illuminated, pdf-to-markdown: root:../pdf-to-markdown)",
+      "skipped_reason": null,
+      "repository": "jejune_doc_The_Mind_Illuminated",
+      "location": "local",
+      "sources": {
+        "document": "root:../jejune_doc_The_Mind_Illuminated",
+        "pdf_to_markdown": "root:../pdf-to-markdown"
+      },
+      "output_file": null,
+      "output_tail": [],
+      "failed_tests": []
+    }
+  ],
+  "counts": {
+    "unchanged": 5,
+    "changed": 0,
+    "build-failed": 0,
+    "image-not-found": 0,
+    "skipped": 1
+  },
+  "coverage": {
+    "entries_without_verdict": []
+  },
+  "exit_status": 0,
+  "preconditions": [
+    {
+      "kind": "realigned",
+      "repository": "jejune_doc_The_Mind_Illuminated",
+      "detail": "aligned on the remote HEAD",
+      "refusal": false
+    },
+    {
+      "kind": "realigned",
+      "repository": "pdf-to-markdown",
+      "detail": "aligned on the remote HEAD",
+      "refusal": false
+    }
+  ]
+}
